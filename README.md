@@ -1,0 +1,26 @@
+# MTR PSD Arrival Lights
+
+Fabric 1.18.2 client addon for [Minecraft Transit Railway](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway) 3.2.2.
+
+Platform screen door and automatic platform gate warning lights flash during the 30 seconds before a train arrives, stay solid while the doors are open, and turn off as soon as the doors close. The flash rate is about 0.5 seconds on and 0.5 seconds off.
+
+## Install
+
+1. Install Minecraft Transit Railway `MTR-fabric-1.18.2-3.2.2`.
+2. Put `MTR-PSD-Arrival-Lights-1.18.2-1.0.3.jar` into the instance `mods` folder.
+3. Launch the game. Locked doors do not flash.
+
+## Build
+
+1. Copy `MTR-fabric-1.18.2-3.2.2.jar` into `libs/`.
+2. Run:
+
+```bash
+./gradlew remapJar
+```
+
+The remapped JAR is written to `build/libs/`.
+
+## License
+
+MIT
