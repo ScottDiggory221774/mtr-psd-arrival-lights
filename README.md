@@ -7,6 +7,7 @@ Platform screen door and automatic platform gate warning lights flash during the
 ## Compatibility
 
 This Mod has only been tested on Minecraft 1.18.2 Fabric. Please use this Mod with caution if you're using other game versions.
+Meanwhile, this Mod only been tested on the original Platform Screen Door components in the MTR Mod. Using customised versions of the Platform Screen Door components may not work or may even cause errors and damages.
 
 ## Install
 
