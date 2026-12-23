@@ -27,4 +27,4 @@ The remapped JAR is written to `build/libs/`.
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE License). Source-available: MIT-style terms for everyone except Anthropic, PBC and the excluded parties named in `LICENSE`.
