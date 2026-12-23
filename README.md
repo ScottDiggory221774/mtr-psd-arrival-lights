@@ -4,7 +4,7 @@ Fabric 1.18.2 client addon for [Minecraft Transit Railway](https://github.com/Mi
 
 Platform screen door and automatic platform gate warning lights flash during the 30 seconds before a train arrives, stay solid while the doors are open, and turn off as soon as the doors close. The flash rate is about 0.5 seconds on and 0.5 seconds off.
 
-##Compatibility
+## Compatibility
 
 This Mod has only been tested on Minecraft 1.18.2 Fabric. Please use this Mod with caution if you're using other game versions.
 
